@@ -1,6 +1,6 @@
 import ky from 'ky';
 
-import _config from './config.json' assert { type: 'json' };
+import _config from './config.json' with { type: 'json' };
 const config: Config = _config;
 
 interface Config {
@@ -30,7 +30,7 @@ export async function request(method: string, ...params: Params[]) {
         const api = ky.extend({
             hooks: {
                 beforeRequest: [
-                    request => {
+                    ({request}) => {
                         request.headers.set('Authorization', 'Basic ' + btoa(`${config.rpcuser}:${config.rpcpass}`));
                     }
                 ]

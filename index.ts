@@ -1,7 +1,7 @@
 import * as _bip32 from 'bip32';
-import * as bitcoin from "bitcoinjs-lib";
-import { toXOnly } from "bitcoinjs-lib/src/psbt/bip371.js";
-import { randomBytes } from 'crypto';
+import * as bitcoin from 'bitcoinjs-lib';
+import { toXOnly } from 'bitcoinjs-lib';
+import { randomBytes } from 'node:crypto';
 import * as ecc from 'tiny-secp256k1';
 
 import * as rpc from './bitcoinrpc.js';
@@ -132,3 +132,4 @@ bitcoin.initEccLib(ecc);
 
   console.log('\n---------------- done ----------------');
 })();
+

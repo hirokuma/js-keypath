@@ -14,11 +14,11 @@
   "description": "",
   "type": "module",
   "dependencies": {
-    "bip32": "^4.0.0",
-    "bitcoinjs-lib": "^6.1.7",
-    "ecpair": "^2.1.0",
-    "ky": "^1.7.4",
-    "tiny-secp256k1": "^2.2.3"
+    "bip32": "^5.0.1",
+    "bitcoinjs-lib": "^7.0.1",
+    "ecpair": "^3.0.1",
+    "ky": "^2.0.2",
+    "tiny-secp256k1": "^2.2.4"
   },
   "devDependencies": {
     "@eslint/js": "^9.18.0",
